@@ -14,7 +14,7 @@ The ExchangeServerBPA tool scans your Exchange 2016 organization and evaluates i
 
 ### Table of Contents --Should this be somewhere else?--
 * [Home (This page)]()
-* [Development Overview](https://github.com/Mike-Crowley/ExchangeServerBPA/wiki/Development-Overview)
+* [Development Overview](https://github.com/cunninghamp/ExchangeAnalyzer/wiki/Development-Overview)
  * [Analysis Engine]()
- * [Rules](https://github.com/Mike-Crowley/ExchangeServerBPA/wiki/BPA-Tests)
+ * [Tests](https://github.com/cunninghamp/ExchangeAnalyzer/wiki/Analyzer-Tests)
  * [Output Engine]()
