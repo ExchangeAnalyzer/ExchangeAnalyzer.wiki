@@ -244,7 +244,14 @@ Recipients
 Public Folders
 
 - Everyone security group is not denied the right to create top-level public folders
-- Number/size of public folders matches best practice?
+- More than 100 PF mailboxes exist
+- Total user mailboxes / number of PF mailboxes is greater than 2000
+- No PF mailboxes are excluded from serving heirarchy
+- Primary PF mailbox contains PF content
+- PF mailboxes co-exist in databases with other mailboxes
+- One or more mailbox users have a default public folder mailbox that is not excluded from serving hierarchy
+- One or more PF mailboxes exceed 80% of recommended maximum PF mailbox size (100Gb)
+- One or more PF mailboxes are exempt from quotas
 
 
 Security
