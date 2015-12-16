@@ -261,3 +261,7 @@ Security
 - Explicit ACLs exist on databases (indicates someone is granting themselves access to all mailboxes at the DB level)
 - LinkedIn Directory Harvest blocked (scumbags)
 - There are more than five administrators delegated at the organizational level
+
+Hybrid
+
+- A Hybrid configuration exists but some servers are running N-2 versions of Exchange
