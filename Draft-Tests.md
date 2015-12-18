@@ -1,3 +1,5 @@
+##Draft tests
+
 Draft lists of tests to be performed by the Exchange Analyzer. These are to be discussed and transferred to the Analyzer-Tests page of the wiki in the final format.
 
 Active Directory
@@ -69,9 +71,9 @@ Network
 
 Exchange Server (Per-Server)
 
+- **EXSRV001:** Exchange Server is missing the latest sp/ru/cu
 - Exchange 2010 or earlier present. Trigger ‘were not scanning’ disclaimer
 - Multi-role not used per PA
-- Exchange Server is missing the latest sp/ru/cu
 - Average LDAP read latency has exceeded 50 milliseconds
 - Maximum LDAP read latency has exceeded 100 milliseconds
 - Average LDAP search latency has exceeded 50 milliseconds
@@ -265,3 +267,4 @@ Security
 Hybrid
 
 - A Hybrid configuration exists but some servers are running N-2 versions of Exchange
+
