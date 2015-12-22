@@ -45,4 +45,4 @@ Below are the tests performed, with their corresponding URLReference and ID. URL
 
 | ID | Name | Description | Reference | Status | Author |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| EXSRV001 | Build Numbers | Exchange Servers are not running the latest build. | https://technet.microsoft.com/en-us/library/hh135098(v=exchg.150).aspx | In development | Paul Cunningham |
+| EXSRV001 | Build Numbers | Exchange Servers are running the latest build. | https://technet.microsoft.com/en-us/library/hh135098(v=exchg.150).aspx | Implemented | Paul Cunningham |
