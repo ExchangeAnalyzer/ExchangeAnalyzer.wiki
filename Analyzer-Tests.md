@@ -11,3 +11,4 @@ Below are the tests performed, with their corresponding URLReference and ID. URL
 | ID | Name | Description | Reference | Status | Author |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | CAS001 | Client Access Namespaces | Check if multiple namespaces exist for a protocol within the same AD site. | [Exchange Team Blog](http://blogs.technet.com/b/exchange/archive/2015/10/06/namespace-planning-in-exchange-2016.aspx) | Implemented | [Paul Cunningham](http://exchangeserverpro.com) |
+| CAS002 | Server FQDNs in URLs | Check that CAS URLs don't contain server FQDNs. | [TechNet](https://technet.microsoft.com/en-us/library/dd351044(v=exchg.150).aspx#digitalcertificatesbestpractices) | In development | [Paul Cunningham](http://exchangeserverpro.com) |
