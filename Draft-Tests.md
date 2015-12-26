@@ -100,7 +100,7 @@ Client Access
 	- Ssl offload in use
 - CAS namespace healthcheck using http://exchangeserverpro.com/testing-exchange-server-2013-client-access-server-health-with-powershell/
 	- **CAS001**: Check if multiple namespaces exist for a protocol within the same AD site
-	- Check that CAS URLs don't contain server FQDNs (all protocols checked)
+	- **CAS002**: Check that CAS URLs don't contain server FQDNs (all protocols checked)
 	- TTL on CAS namespace(s) DNS entries is too high (should be low to allow fast propagation of changes)
 - OWA
 	- UPN logon format is in use (recommended to use UPN logon format)
