@@ -4,7 +4,7 @@ Below are the tests performed, with their corresponding URLReference and ID. URL
 
 | ID | Name | Description | Reference | Status | Author |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| EXSRV001 | Exchange Versions | Exchange Analyzer supports Exchange Server 2013 or later. |  | In development | [Paul Cunningham](http://exchangeserverpro.com) |
+| EXSRV001 | Exchange Versions | Exchange Analyzer supports Exchange Server 2013 or later. | n/a | Implemented | [Paul Cunningham](http://exchangeserverpro.com) |
 | EXSRV002 | Build Numbers | Exchange Servers are running the latest build. | [TechNet](https://technet.microsoft.com/en-us/library/hh135098(v=exchg.150).aspx) | Implemented | [Paul Cunningham](http://exchangeserverpro.com) |
 
 ### Client Access
