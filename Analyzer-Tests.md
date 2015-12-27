@@ -18,4 +18,4 @@ Below are the tests performed, with their corresponding URLReference and ID. URL
 
 | ID | Name | Description | Reference | Status | Author |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| DB001 | Database Backups | A database backup has run in the last 24 hours |  | In development | [Paul Cunningham](http://exchangeserverpro.com) |
+| DB001 | Database Backups | A database backup has run in the last 24 hours | n/a | Implemented | [Paul Cunningham](http://exchangeserverpro.com) |
