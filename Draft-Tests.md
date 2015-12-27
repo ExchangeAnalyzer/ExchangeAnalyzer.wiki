@@ -72,7 +72,7 @@ Network
 Exchange Server (Per-Server)
 
 - **EXSRV001:** Exchange Server is missing the latest sp/ru/cu
-- Exchange 2010 or earlier present. Trigger ‘were not scanning’ disclaimer
+- **EXSRV002:** Exchange 2010 or earlier present. Trigger ‘were not scanning’ disclaimer
 - Multi-role not used per PA
 - Average LDAP read latency has exceeded 50 milliseconds
 - Maximum LDAP read latency has exceeded 100 milliseconds
