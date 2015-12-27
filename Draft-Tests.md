@@ -71,8 +71,8 @@ Network
 
 Exchange Server (Per-Server)
 
-- **EXSRV001:** Exchange Server is missing the latest sp/ru/cu
-- **EXSRV002:** Exchange 2010 or earlier present. Trigger ‘were not scanning’ disclaimer
+- **EXSRV001:** Exchange 2010 or earlier present.
+- **EXSRV002:** Exchange Server is missing the latest sp/ru/cu
 - Multi-role not used per PA
 - Average LDAP read latency has exceeded 50 milliseconds
 - Maximum LDAP read latency has exceeded 100 milliseconds
@@ -117,18 +117,19 @@ Client Access
 
 Databases
 
+- **DB001**: Last backup not recent (I have a script for this)
+- Database dismounted
+- This database can be overwritten by a restore checked
+- Recovery database present
 - Databases not on refs (2016 only)
 - Any databases have circular logging enabled (alert if single copy DB has circ logging enabled)
 - Databases have no quotas configured (should warn because it allows uncontrolled growth)
 - Deleted item retention not enabled (should be enabled)
 - Deleted mailbox retention not enabled (should be enabled)
-- Last backup not recent (I have a script for this)
 - Low disk space for database volume
 - Low disk space for transaction log volume
-- Database dismounted
-- This database can be overwritten by a restore checked
 - Exchange database size exceeds 200GB
-- Recovery database present
+
 
  
 Database Availability Groups (Per DAG)
