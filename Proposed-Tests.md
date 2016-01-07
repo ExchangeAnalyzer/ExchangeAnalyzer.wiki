@@ -1,6 +1,6 @@
-##Draft tests
+##Proposed Tests
 
-Draft lists of tests to be performed by the Exchange Analyzer. These are to be discussed and transferred to the Analyzer-Tests page of the wiki in the final format.
+This document contains a draft list of proposed tests to be performed by the Exchange Analyzer. Any tests prefixed with a Test ID in bold have already been added to the Exchange Analyzer.
 
 Active Directory
 

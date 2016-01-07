@@ -1,4 +1,4 @@
-Below are the tests performed, with their corresponding URLReference and ID. URLReferences should support the test, either by backing up the claim (i.e. "Mailbox servers should have at least 8GB RAM") and/or providing more detail to the user.
+This document contains the tests performed by the Exchange Analyzer, with their corresponding Test ID and Reference. The Reference should support the test, either by backing up the claim (i.e. "Mailbox servers should have at least 8GB RAM") and/or providing more detail to the user who is running the Exchange Analyzer.
 
 ### Exchange Servers
 
@@ -18,4 +18,4 @@ Below are the tests performed, with their corresponding URLReference and ID. URL
 
 | ID | Name | Description | Reference | Status | Author |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| DB001 | Database Backups | A database backup has run in the last 24 hours | n/a | Implemented | [Paul Cunningham](http://exchangeserverpro.com) |
+| DB001 | Database Backups | Check that a database backup has run in the last 24 hours | n/a | Implemented | [Paul Cunningham](http://exchangeserverpro.com) |
