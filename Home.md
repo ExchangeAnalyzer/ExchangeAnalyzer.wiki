@@ -1,4 +1,16 @@
-##  Welcome to the ExchangeAnalyzer wiki!
+#Exchange Analyzer Wiki
+
+Welcome to the Exchange Analyzer wiki.
+
+###Table of Contents
+
+- [Exchange Analyzer Homepage](https://github.com/cunninghamp/ExchangeAnalyzer)
+- [Wiki Home Page](https://github.com/cunninghamp/ExchangeAnalyzer/wiki)
+	- [Exchange Analyzer Tests](https://github.com/cunninghamp/ExchangeAnalyzer/wiki/Exchange-Analyzer-Tests)
+	- [Draft Tests](https://github.com/cunninghamp/ExchangeAnalyzer/wiki/Draft-Tests)
+	- [Development Overview](https://github.com/cunninghamp/ExchangeAnalyzer/wiki/Development-Overview)
+	- [How to Contribute](https://github.com/cunninghamp/ExchangeAnalyzer/wiki/How-to-Contribute)
+
 ### Background and Purpose
 Historically, Microsoft has provided tools to scan an Exchange Server organization to check its configuration against known "Best Practices". Exchange 2007 and 2010 included these Best Practice Analyzers (BPA) within the the server software itself, while Exchange 2013's version was shipped externally.
 
