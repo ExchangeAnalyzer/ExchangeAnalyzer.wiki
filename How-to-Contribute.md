@@ -9,9 +9,9 @@ You can contribute to the development of the Exchange Analyzer by:
 - Requesting tests that you think should be included in the Exchange Analyzer
 - Writing tests yourself, or contributing code to fix bugs
 
-To contribute code for tests or bug fixes use a pull request in GIthub. The suggested workflow is:
+To contribute code for tests or bug fixes use a pull request in Github. The suggested workflow is:
 
-1. Create a fork of the repository
+1. Create a fork of the development branch of the repository
 2. Make your changes to the forked version
 3. Submit a pull request
 
