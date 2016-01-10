@@ -1,6 +1,6 @@
 #Exchange Analyzer FAQ
 
-Here are the frequently asked questions about the Exchange Analyzer tool. If your question is not answered here you can email feedback@exchangeanalyzer.com.
+Here are the frequently asked questions about the Exchange Analyzer tool. If your question is not answered here you can email feedback@exchangeanalyzer.com and include the HTML report file and the -verbose output from your environment.
 
 - [A test has failed but I don't think it should have/I don't understand why?](#a-test-has-failed-but-i-dont-think-it-should-havei-dont-understand-why)
 - [Script error: The script cannot be run because the following modules are missing: ExchangeAnalyzer](#script-error-the-script-cannot-be-run-because-the-following-modules-are-missing-exchangeanalyzer)
@@ -14,7 +14,7 @@ Tests may fail if:
 * You have made a deliberate decision to deviate from best practices in your environment
 * The test encountered an unexpected error
 
-If you think a test has failed incorrectly, or disagree with the recommended practice, send an email to feedback@exchangeanalyzer.com.
+If you think a test has failed incorrectly, or disagree with the recommended practice, send an email to feedback@exchangeanalyzer.com and include the HTML report file and the -verbose output from your environment.
 
 ##Script error: The script cannot be run because the following modules are missing: ExchangeAnalyzer
 
