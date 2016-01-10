@@ -4,8 +4,8 @@ This document contains the tests performed by the Exchange Analyzer, with their 
 
 | ID | Name | Description | Reference | Status | Author |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| EXSRV001 | Exchange Versions | Exchange Analyzer supports Exchange Server 2013 or later. | n/a | Implemented | [Paul Cunningham](http://exchangeserverpro.com) |
-| EXSRV002 | Build Numbers | Exchange Servers are running the latest build. | [TechNet](https://technet.microsoft.com/en-us/library/hh135098(v=exchg.150).aspx) | Implemented | [Paul Cunningham](http://exchangeserverpro.com) |
+| EXSRV001 | Exchange Versions | Exchange Analyzer supports Exchange Server 2013 or later. | [Wiki](https://github.com/cunninghamp/ExchangeAnalyzer/wiki/Frequently-Asked-Questions#why-doesnt-exchange-analyzer-support-exchange-server-2010-or-earlier) | Implemented | [Paul Cunningham](http://exchangeserverpro.com) |
+| EXSRV002 | Build Numbers | Check if Exchange Servers are running the latest build. | [TechNet](https://technet.microsoft.com/en-us/library/hh135098(v=exchg.150).aspx) | Implemented | [Paul Cunningham](http://exchangeserverpro.com) |
 
 ### Client Access
 
