@@ -2,9 +2,14 @@
 
 Here are the frequently asked questions about the Exchange Analyzer tool. If your question is not answered here you can email feedback@exchangeanalyzer.com and include the HTML report file and the -verbose output from your environment.
 
+- [Why doesn't Exchange Analyzer support Exchange Server 2010 or earlier?](#why-doesnt-exchange-analyzer-support-exchange-server-2010-or-earlier)
 - [A test has failed but I don't think it should have/I don't understand why?](#a-test-has-failed-but-i-dont-think-it-should-havei-dont-understand-why)
 - [Script error: The script cannot be run because the following modules are missing: ExchangeAnalyzer](#script-error-the-script-cannot-be-run-because-the-following-modules-are-missing-exchangeanalyzer)
 - [Why do I get a warning about Get-ClientAccessServer being deprecated?](#why-do-I-get-a-warning-about-get-clientaccessserver-being-deprecated)
+
+##Why doesn't Exchange Analyzer support Exchange Server 2010 or earlier?
+
+Best practices analyzers are already provided by Microsoft for Exchange Server 2010 and earlier. We're not trying to re-invent existing tools, especially for products that are declining in use.
 
 ##A test has failed but I don't think it should have/I don't understand why?
 
