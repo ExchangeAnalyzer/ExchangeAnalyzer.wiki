@@ -2,8 +2,19 @@
 
 Here are the frequently asked questions about the Exchange Analyzer tool. If your question is not answered here you can email feedback@exchangeanalyzer.com.
 
+- [A test has failed but I don't think it should have/I don't understand why?](#a-test-has-failed-but-i-dont-think-it-should-havei-dont-understand-why)
 - [Script error: The script cannot be run because the following modules are missing: ExchangeAnalyzer](#script-error-the-script-cannot-be-run-because-the-following-modules-are-missing-exchangeanalyzer)
 - [Why do I get a warning about Get-ClientAccessServer being deprecated?](#why-do-I-get-a-warning-about-get-clientaccessserver-being-deprecated)
+
+##A test has failed but I don't think it should have/I don't understand why?
+
+Tests may fail if:
+
+* Your environment genuinely doesn't meet the recommended practice for that item
+* You have made a deliberate decision to deviate from best practices in your environment
+* The test encountered an unexpected error
+
+If you think a test has failed incorrectly, or disagree with the recommended practice, send an email to feedback@exchangeanalyzer.com.
 
 ##Script error: The script cannot be run because the following modules are missing: ExchangeAnalyzer
 
