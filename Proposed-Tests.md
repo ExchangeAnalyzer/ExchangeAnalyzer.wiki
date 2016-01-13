@@ -16,8 +16,7 @@ Active Directory
 - A Single-labeled DNS Domain was Detected
 - Domain controllers are not running latest service pack
 - Some dcs arent gcs
-- **AD001 and AD002 **2008+ FFL? (2003 not supported)
-
+- **AD001 and AD002 ** 2008+ FFL? (2003 not supported)
 
 Exchange Organization
 
