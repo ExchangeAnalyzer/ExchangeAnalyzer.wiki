@@ -19,3 +19,10 @@ This document contains the tests performed by the Exchange Analyzer, with their 
 | ID | Name | Description | Reference | Status | Author |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | DB001 | Database Backups | Check that a database backup has run in the last 24 hours | n/a | Implemented | [Paul Cunningham](http://exchangeserverpro.com) |
+
+###Active Directory
+
+| ID | Name | Description | Reference | Status | Author |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| AD001 | AD Domain Level | Check that the Active Directory Domain(s) are Windows 2008 or greater| n/a | In Progress | [Damian Scoles](http://justaucguy.wordpress.com/) |
+| AD002 | AD Forest Level | Check that the Active Directory Forest is Windows 2008 or greater | n/a | In Progress | [Damian Scoles](http://justaucguy.wordpress.com/) |
