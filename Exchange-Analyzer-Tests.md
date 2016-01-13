@@ -5,13 +5,13 @@ This document contains the tests performed by the Exchange Analyzer, with their 
 | ID | Name | Description | Reference | Status | Author |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | EXSRV001 | Exchange Versions | Exchange Analyzer supports Exchange Server 2013 or later. | [Wiki](https://github.com/cunninghamp/ExchangeAnalyzer/wiki/Frequently-Asked-Questions#why-doesnt-exchange-analyzer-support-exchange-server-2010-or-earlier) | Implemented | [Paul Cunningham](http://exchangeserverpro.com) |
-| EXSRV002 | Build Numbers | Check if Exchange Servers are running the latest build. | [TechNet](https://technet.microsoft.com/en-us/library/hh135098(v=exchg.150).aspx) | Implemented | [Paul Cunningham](http://exchangeserverpro.com) |
+| EXSRV002 | Build Numbers | Check if Exchange Servers are running the latest build. | [Exchange Server Pro](http://exchangeserverpro.com/exchange-best-practices-keeping-servers-updates/) | Implemented | [Paul Cunningham](http://exchangeserverpro.com) |
 
 ### Client Access
 
 | ID | Name | Description | Reference | Status | Author |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| CAS001 | Client Access Namespaces | Check if multiple namespaces exist for a protocol within the same AD site. | [Exchange Team Blog](http://blogs.technet.com/b/exchange/archive/2015/10/06/namespace-planning-in-exchange-2016.aspx) | Implemented | [Paul Cunningham](http://exchangeserverpro.com) |
+| CAS001 | Client Access Namespaces | Check if multiple namespaces exist for a protocol within the same AD site. | [Exchange Server Pro](http://exchangeserverpro.com/exchange-best-practices-client-access-namespaces/) | Implemented | [Paul Cunningham](http://exchangeserverpro.com) |
 | CAS002 | Server FQDNs in URLs | Check that CAS URLs don't contain server FQDNs. | [TechNet](https://technet.microsoft.com/en-us/library/dd351044(v=exchg.150).aspx#digitalcertificatesbestpractices) | Implemented | [Paul Cunningham](http://exchangeserverpro.com) |
 
 ###Databases
