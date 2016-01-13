@@ -11,7 +11,3 @@ Welcome to the Exchange Analyzer wiki.
 	- [Development Overview](https://github.com/cunninghamp/ExchangeAnalyzer/wiki/Development-Overview)
 	- [How to Contribute](https://github.com/cunninghamp/ExchangeAnalyzer/wiki/How-to-Contribute)
 - [Exchange Analyzer Homepage](https://github.com/cunninghamp/ExchangeAnalyzer)
-
-###Mailing List
-
-To subscribe to receive news and updates about Exchange Analyzer by email [click here](http://tinyletter.com/ExchangeAnalyzer).
