@@ -47,6 +47,8 @@ The *Tests.xml* file contains information about each test. If a test is not adde
 ###Tests
 Each test is a standalone PowerShell script named according to the test ID. If a test is added to the *Tests.xml* file then the script will look for a matching script file in the Tests folder. If no matching script file is found then that test will not be performed.
 
+**Tip:** Removing all other tests from the \Tests folder will make your development faster because the missing tests will be skipped.
+
 ##How to Add a New Test
 
 To add a new test to the Exchange Analyzer:
