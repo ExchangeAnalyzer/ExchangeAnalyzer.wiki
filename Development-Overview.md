@@ -97,9 +97,9 @@ An example test file is included in the \Examples folder of the repository.
 
 ##Releases and Branches
 
-The Master branch of the Github repository will always contain the latest, tested code that is expected to work well in most environments. Master may still contain bugs due the variety of Exchange environments in the field. Stable and well-tested builds from Master will be uploaded to the TechNet Script Gallery as well.
+The Master branch of the Github repository will always contain the latest, tested code that is expected to work well in most environments. That said, Master may still contain bugs due the variety of Exchange environments in the field. Master is used to generate releases, and releases will be uploaded to the TechNet Script Gallery as well.
 
-The Development branch will is where ongoing development and testing takes place.
+The Development branch is where ongoing development and testing takes place.
 
 Branches, or forks, off Development are used to create individual tests, bug fixes, or feature changes.
 
