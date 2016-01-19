@@ -9,6 +9,7 @@ The goal of the Exchange Analyzer project is to develop a free, open source tool
 - [Exchange Analyzer Components](#exchange-analyzer-components)
 - [How to Add a New Test](#how-to-add-a-new-test)
 - [Releases and Branches](#releases)
+- [Future Development Considerations](#future-development-considerations)
 
 ##Environment Requirements and Boundaries
 
