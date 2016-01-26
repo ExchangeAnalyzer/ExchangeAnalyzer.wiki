@@ -205,7 +205,9 @@ Transport
 
 - Health
 	- Frozen Queues Detected
-	- Categorizer queue length beyond threshold	
+	- Categorizer queue length beyond threshold
+	- Recent back pressure events, or count of recent BP events (indicating resource exhaustion)
+	
 
 
 Mobile
@@ -267,4 +269,3 @@ Security
 Hybrid
 
 - A Hybrid configuration exists but some servers are running N-2 versions of Exchange
-
