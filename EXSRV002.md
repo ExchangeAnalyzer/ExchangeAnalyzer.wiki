@@ -1,20 +1,19 @@
-#Template for Wiki documentation of Exchange Analyzer Tests
+#Build Numbers
 
-A short description of the test. This should match what is in Tests.xml and [[the list of Exchange Analyzer tests|Exchange-Analyzer-Tests]].
+Check if Exchange Servers are running the latest build.
 
 ##Best Practice
 
-A short explanation of the best practice that the test is checking for.
-- A link to more information (such as a blog post you wrote, or TechNet article)
+Maintaining your Exchange Servers with the latest updates is a best practice. Staying up to date with the new builds of any software product is generally a good idea, because it means you’re receiving the latest bug fixes, security updates, and feature compatibility with any integrated components.
+
+- [Read more](http://exchangeserverpro.com/exchange-best-practices-keeping-servers-updates/)
 
 ##What To Do
 
-Guidance as to how the person should respond if their environment does not align with the best practice.
-- Links to further resources
-- Such as tutorials
-- Videos
-- Books, etc
+Update your Exchange servers to a supported build, and implement a regular change cycle to maintain the servers with future updates.
+- [Servicing Exchange 2013](http://blogs.technet.com/b/exchange/archive/2013/02/08/servicing-exchange-2013.aspx)
+- [Exchange Server Updates: build numbers and release dates](https://technet.microsoft.com/en-us/library/hh135098(v=exchg.150).aspx)
 
 ##Exceptions
 
-Some tests may fail but can be ignored, for example, a lack of database backups can be ignored if the environment knows they are using native data protection. This section can also dispute mistaken assumptions, eg "We don't need backups because we take snapshots of the VMs."
+Some applications and third party integrations may not be supported on the latest version of Exchange. In such cases, you may need to wait short period of time for those products to make a supportability statement before you update. However, if other applications are causing you to run unsupported versions of Exchange, then you should reconsider your use of those products.
