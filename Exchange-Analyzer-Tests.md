@@ -24,5 +24,5 @@ This document contains the tests performed by the Exchange Analyzer, with their 
 
 | ID | Name | Description | Reference | Status | Author |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| AD001 | AD Domain Level | Check that the Active Directory Domain(s) are Windows 2008 or greater| [[More Info|AD001]] | In Progress | [Damian Scoles](http://justaucguy.wordpress.com/) |
-| AD002 | AD Forest Level | Check that the Active Directory Forest is Windows 2008 or greater | [[More Info|AD001]] | In Progress | [Damian Scoles](http://justaucguy.wordpress.com/) |
+| AD001 | AD Domain Level | Check that the Active Directory Domain(s) are Windows 2008 or greater| [[More Info|AD001]] | Implemented | [Damian Scoles](http://justaucguy.wordpress.com/) |
+| AD002 | AD Forest Level | Check that the Active Directory Forest is Windows 2008 or greater | [[More Info|AD001]] | Implemented | [Damian Scoles](http://justaucguy.wordpress.com/) |
