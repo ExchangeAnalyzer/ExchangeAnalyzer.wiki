@@ -6,7 +6,7 @@ Check if Exchange Servers are running the latest build.
 
 Maintaining your Exchange Servers with the latest updates is a best practice. Staying up to date with the new builds of any software product is generally a good idea, because it means you’re receiving the latest bug fixes, security updates, and feature compatibility with any integrated components.
 
-- [Read more](http://exchangeserverpro.com/exchange-best-practices-keeping-servers-updates/)
+- [Exchange Best Practices: Keeping Servers Updated](http://exchangeserverpro.com/exchange-best-practices-keeping-servers-updates/)
 
 ##What To Do
 
