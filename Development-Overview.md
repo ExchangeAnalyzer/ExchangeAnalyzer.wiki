@@ -37,6 +37,10 @@ The main script is Run-ExchangeAnalyzer.ps1. This script will collect informatio
 
 Tests should make use of information collected in standard variables in the main script, e.g. **$ExchangeServers** contains the results of *Get-ExchangeServer*, so you do not need to run *Get-ExchangeServer* multiple times in different tests.
 
+If you need to suggest a new standard variable that will serve multiple tests, please do so by including it in your pull request. If the commands required to collect the data are greater than a single cmdlet, consider adding it as a function to the PowerShell module instead.
+
+The overriding goal is to keep the main script, Run-ExchangeAnalyzer.ps1, as lean as possible.
+
 ###PowerShell Module
 The ExchangeAnalyer PowerShell module contains helper functions that are used by other tests, or that collect information into a variable to be used by other tests. For example, the *Get-TestResultObject* function is called by every test to roll a custom object representing the results of that test.
 
