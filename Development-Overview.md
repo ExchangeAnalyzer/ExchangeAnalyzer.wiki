@@ -18,7 +18,7 @@ The Exchange Analyzer is expected to work with the following requirements:
 - Any number of:
 	- Exchange Server 2013 Client Access or Mailbox servers
 	- Exchange Server 2016 Mailbox servers 
-- Exchange Management Shell
+- Exchange Management Shell **and** PS Remoting
 - PowerShell 4.0
 - Running from a domain-joined computer
 
@@ -52,16 +52,7 @@ Each test is a standalone PowerShell script named according to the test ID. If a
 
 ##How to Add a New Test
 
-To add a new test to the Exchange Analyzer:
-
-1. Create a branch off the Development branch for the test you are creating
-2. Request or allocate a test ID, and update the Wiki pages ([Proposed Tests](https://github.com/cunninghamp/ExchangeAnalyzer/wiki/Proposed-Tests), and [Exchange Analyzer Tests](https://github.com/cunninghamp/ExchangeAnalyzer/wiki/Exchange-Analyzer-Tests))
-3. Create the test
-	- Add TESTID.ps1 to the \Tests folder
-	- Write your code in TESTID.ps1
-	- Add details of the test to Tests.xml
-	- Perform testing/debugging
-4. Submit a pull request
+The suggested development workflow is on the [[How to Contribute]] page of this Wiki.
 
 An example test file is included in the \Examples folder of the repository.
 
@@ -99,7 +90,7 @@ An example test file is included in the \Examples folder of the repository.
 
 The Master branch of the Github repository will always contain the latest, tested code that is expected to work well in most environments. That said, Master may still contain bugs due the variety of Exchange environments in the field. Master is used to generate releases, and releases will be uploaded to the TechNet Script Gallery as well.
 
-The Development branch is where ongoing development and testing takes place.
+The Development branch is where ongoing development and testing takes place. Your pull requests should be to the development branch, not master.
 
 Branches, or forks, off Development are used to create individual tests, bug fixes, or feature changes.
 
