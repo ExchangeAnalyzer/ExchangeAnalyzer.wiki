@@ -58,7 +58,7 @@ Hardware
 - Exchange server has less than X cpu core (or more than y)
 - Exchange server has less than x cpu sockets (or more than y)
 - Detect VMware/hyperv and reference kb support page
-
+- Power Plan is set to High Performance
 
 Network
 
@@ -66,6 +66,7 @@ Network
 - Computer is using WINS
 - Nic teaming is enabled
 - Ipv6 is disabled
+- Power Management is disabled on NICs
 
 
 Exchange Server (Per-Server)
