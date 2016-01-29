@@ -2,6 +2,8 @@
 
 Exchange Analyzer is an open source, community-driven software project. Our development guidelines are a work in progress as the project grows, so please be patient with us. If you have any questions or suggestions, let us know at feedback@exchangeanalyzer.com.
 
+All contributions are welcome.
+
 You can contribute to the development of the Exchange Analyzer by:
 
 - Running Exchange Analyzer in your own environments
