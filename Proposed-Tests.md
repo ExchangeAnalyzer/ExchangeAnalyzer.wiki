@@ -57,8 +57,8 @@ Hardware
 - Exchange server has less than X RAM (or more than y)
 - Exchange server has less than X cpu core (or more than y)
 - Exchange server has less than x cpu sockets (or more than y)
-- Detect VMware/hyperv and reference kb support page
-- Power Plan is set to High Performance
+- **HW001:** Detect VMware/hyperv and reference kb support page
+- **HW002:** Power Plan is set to High Performance
 
 Network
 
