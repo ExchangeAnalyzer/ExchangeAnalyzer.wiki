@@ -25,11 +25,11 @@ Exchange Organization
 
 Windows Server (Per Server)
 
-- **[WSSRV001]** Free space on C: volume - alert if less than 30% or less than 30Gb
-- **[WSSRV002]** Total size of C: volume at least 130GB
+- **WSSRV001** Free space on C: volume - alert if less than 30% or less than 30Gb
+- **WSSRV002** Total size of C: volume at least 130GB
 - Depth of IIS logs (age of oldest log) - if exceeds 90 days (which indicates no compression or clean-up is occurring)
 - Exchange server running SQL Server (or, a SQL product is installed)
-- **[WSSRV003]** Page file RAM + 10MB
+- **WSSRV003** Page file RAM + 10MB
 - Uac disabled
 - Nlb installed
 - Windows OSes aren’t at latest service pack
