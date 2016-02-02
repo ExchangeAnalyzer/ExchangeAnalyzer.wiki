@@ -230,10 +230,10 @@ Address Lists/OAB
 
 - address lists updates to 2007+? http://blogs.technet.com/b/exchange/archive/2007/01/11/3397719.aspx
 - OAB hasn’t updated recently
-- OAB hasn’t copied to CAS servers
+- OAB hasn’t copied to CAS servers (not relevant to Ex2013/2016)
 - Not all CAS servers are configured to distribute OABs
 - OABs are still configured to use PF distribution
-
+- More than one OABgen org mailbox within an AD Site
 
 Recipients
 
