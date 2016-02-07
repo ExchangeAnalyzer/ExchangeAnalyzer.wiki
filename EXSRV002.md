@@ -14,6 +14,8 @@ Update your Exchange servers to a supported build, and implement a regular chang
 - [Servicing Exchange 2013](http://blogs.technet.com/b/exchange/archive/2013/02/08/servicing-exchange-2013.aspx)
 - [Exchange Server Updates: build numbers and release dates](https://technet.microsoft.com/en-us/library/hh135098(v=exchg.150).aspx)
 
+For Edge Transport servers, the report may be a false-positive due to EdgeSync not updating Active Directory with the new build number when an Edge server is upgraded. To correct this, recreate the Edge Subscription so that Active Directory is updated with the actual build number of the Edge Transport server.
+
 ##Exceptions
 
 Some applications and third party integrations may not be supported on the latest version of Exchange. In such cases, you may need to wait short period of time for those products to make a supportability statement before you update. However, if other applications are causing you to run unsupported versions of Exchange, then you should reconsider your use of those products.
