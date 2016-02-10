@@ -58,7 +58,11 @@ Each test is a standalone PowerShell script named according to the test ID. If a
 
 The suggested development workflow is on the [[How to Contribute]] page of this Wiki.
 
-An example test file is included in the \Examples folder of the repository.
+A test should be one of two types:
+- A Passed/Info test, where the possible results are Passed or Info. Your test logic should add items to $passedlist or $infolist only. The report may still show a warning result if an unexpected error occurs. An example of this type of test is the check for Exchange 2010 or earlier servers, to flag as an "Info" result that those servers will not be analyzed.
+- A Passed/Warning/Failed test, where the possible results are Passed, Warning, or Failed. Your test logic should add items to $passedlist, $warninglist, or $failed list only. An example of this type of test is the check for database backup time stamps.
+
+An example test file is included in the \Examples folder of the repository with the following sample code to get you started.
 
 
     #This is your test
