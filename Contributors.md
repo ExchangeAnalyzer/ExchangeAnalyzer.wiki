@@ -13,3 +13,7 @@ The Exchange Analyzer core team are:
 ##Additional Contributions
 
 Additional contributors are welcome. Please refer to the [[Development Overview]] and [[How to Contribute]].
+
+Thank you to the following contributors:
+
+- Chris Brown ([Blog](https://www.flamingkeys.com) | [Twitter](https://twitter.com/chrisbrownie))
