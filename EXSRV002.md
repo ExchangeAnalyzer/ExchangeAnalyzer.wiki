@@ -1,6 +1,6 @@
 #Build Numbers
 
-Check if Exchange Servers are running the latest build.
+Check if Exchange Servers are running the latest build. If the script can't connect to TechNet to retrieve the latest build numbers, then it will throw a warning. You can manually check your server build numbers using the links below.
 
 ##Best Practice
 
