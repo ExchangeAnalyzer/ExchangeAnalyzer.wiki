@@ -105,10 +105,11 @@ Client Access
 - OWA
 	- UPN logon format is in use (recommended to use UPN logon format)
 	- Authentication method matches with ECP vdir (should match)
-- If POP service enabled:
-	- POP disallows plain text login (should be disallowed)
-	- POP protocol logging disabled (should be disabled due to lack of automatic cleanup)
-	- X509.CertificateName configured (should be configured and should be a name that is on the cert)
+- POP service:
+	- **POP001**: POP service(s) running? (Info only)
+	- **POP002**: POP disallows plain text login (should be disallowed)
+	- **POP003**: POP protocol logging disabled (should be disabled due to lack of automatic cleanup)
+	- **POP004**: X509.CertificateName configured (should be configured and should be a name that is on the cert)
 - If IMAP service enabled:
 	- IMAP disallows plain text login (should be disallowed)
 	- IMAP protocol logging disabled (should be disabled)
