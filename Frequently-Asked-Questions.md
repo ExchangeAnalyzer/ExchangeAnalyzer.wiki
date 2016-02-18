@@ -6,6 +6,7 @@ Here are the frequently asked questions about the Exchange Analyzer tool. If you
 - [A test has failed but I don't think it should have/I don't understand why?](#a-test-has-failed-but-i-dont-think-it-should-havei-dont-understand-why)
 - [Script error: The script cannot be run because the following modules are missing: ExchangeAnalyzer](#script-error-the-script-cannot-be-run-because-the-following-modules-are-missing-exchangeanalyzer)
 - [Why do I get a warning about Get-ClientAccessServer being deprecated?](#why-do-I-get-a-warning-about-get-clientaccessserver-being-deprecated)
+- [Why do I get an error about the ActiveDirectory module not being installed?](#why-do-i-get-an-error-about-the-activedirectory-module-not-being-installed)
 
 ##Why doesn't Exchange Analyzer support Exchange Server 2010 or earlier?
 
@@ -36,3 +37,11 @@ Refer to the installation instructions and ensure that you have copied the Power
 This warning does not impact the operations of the Exchange Analyzer.
 
 Exchange Server 2016 no longer has a Client Access server role. All of the Client Access server functionality from Exchange Server 2013 has been merged into the Mailbox server role for Exchange 2016. As such, a new cmdlet Get-ClientAccessService exists for Exchange 2016. However, the Get-ClientAccessServer cmdlet is also included, with the warning that it has been deprecated and may be removed in future.
+
+##Why do I get an error about the ActiveDirectory module not being installed?
+
+Some of the tests rely on PowerShell cmdlets that are provided by the Active Directory module. To install the Active Directory module run:
+
+```
+Install-WindowsFeature RSAT-AD-PowerShell
+```
