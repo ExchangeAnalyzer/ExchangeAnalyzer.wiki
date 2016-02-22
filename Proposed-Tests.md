@@ -98,6 +98,7 @@ Client Access
 	- RC4 cipher support (should be disabled)
 	- Certificate Principal Mismatch (We should validate against vdir configs not hostname)
 	- Ssl offload in use
+	- Qualys SSL Lab test grade via API (I have a script for this)
 - CAS namespace healthcheck using http://exchangeserverpro.com/testing-exchange-server-2013-client-access-server-health-with-powershell/
 	- **CAS001**: Check if multiple namespaces exist for a protocol within the same AD site
 	- **CAS002**: Check that CAS URLs don't contain server FQDNs (all protocols checked)
