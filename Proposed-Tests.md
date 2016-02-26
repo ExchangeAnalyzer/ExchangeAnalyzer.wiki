@@ -25,11 +25,11 @@ Exchange Organization
 
 Windows Server (Per Server)
 
-- **WSSRV001** Free space on C: volume - alert if less than 30% or less than 30Gb
-- **WSSRV002** Total size of C: volume at least 130GB
+- **WSSRV001:** Free space on C: volume - alert if less than 30% or less than 30Gb
+- **WSSRV002:** Total size of C: volume at least 130GB
 - Depth of IIS logs (age of oldest log) - if exceeds 90 days (which indicates no compression or clean-up is occurring)
 - Exchange server running SQL Server (or, a SQL product is installed)
-- **WSSRV003** Page file RAM + 10MB
+- **WSSRV003:** Pagefile RAM + 10MB
 - Uac disabled
 - Nlb installed
 - Windows OSes aren’t at latest service pack
@@ -49,8 +49,10 @@ Windows Server (Per Server)
 - X errors in app/sys log?
 - Av exclusions (how to test? Just generate the list for manual verification I guess.)
 - Exchange Server DNS name resolution failure
-- More than x users logging in interactivly
-
+- More than x users logging in interactively
+- **WSSRV004:** Pagefile min and max size
+- **WSSRV005:** System managed Pagefile
+- **WSSRV006:** Pagefile size not over 32GB +10MB
 
 Hardware
 
@@ -66,7 +68,7 @@ Network
 - Computer is using WINS
 - Nic teaming is enabled
 - Ipv6 is disabled
-- Power Management is disabled on NICs
+- **NET001:** Power Management is disabled on NICs
 
 
 Exchange Server (Per-Server)
