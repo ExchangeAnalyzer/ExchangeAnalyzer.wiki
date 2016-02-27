@@ -27,6 +27,6 @@
  - [[WSSRV006]]
 - Hardware
  - [[HW001]]
- - [[HW001]]
+ - [[HW002]]
 - Network
  - [[NET001]]
