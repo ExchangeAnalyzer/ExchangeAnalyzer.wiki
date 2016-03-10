@@ -96,8 +96,8 @@ Client Access
 	- SSL cert is from public CA (or at least the cert bound to front end site in IIS is)
 	- Key length at least 2048 bits
 	- Expiring SSL certs (how long until it will expire)
-	- SSL3 protocol support (should be disabled)
-	- RC4 cipher support (should be disabled)
+	- **CAS003**: SSL3 protocol support (should be disabled)
+	- **CAS004**: RC4 cipher support (should be disabled)
 	- Certificate Principal Mismatch (We should validate against vdir configs not hostname)
 	- Ssl offload in use
 	- Qualys SSL Lab test grade via API (I have a script for this)
