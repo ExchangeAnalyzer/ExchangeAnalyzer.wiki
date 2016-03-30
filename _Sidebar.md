@@ -1,5 +1,6 @@
 ###Exchange Analyzer Info
 - [Wiki Home Page](https://github.com/cunninghamp/ExchangeAnalyzer/wiki)
+- [[Using Exchange Analyzer]]
 - [[Development Overview]]
 - [[Exchange Analyzer Tests]]
 - [[Frequently Asked Questions]]
