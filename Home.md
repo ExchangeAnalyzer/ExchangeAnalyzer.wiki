@@ -2,12 +2,11 @@
 
 Welcome to the Exchange Analyzer wiki.
 
-###Table of Contents
-
-- Wiki Home Page
-	- [Frequently Asked Questions](https://github.com/cunninghamp/ExchangeAnalyzer/wiki/Frequently-Asked-Questions)
-	- [Exchange Analyzer Tests](https://github.com/cunninghamp/ExchangeAnalyzer/wiki/Exchange-Analyzer-Tests)
-	- [Proposed Tests](https://github.com/cunninghamp/ExchangeAnalyzer/wiki/Proposed-Tests)
-	- [Development Overview](https://github.com/cunninghamp/ExchangeAnalyzer/wiki/Development-Overview)
-	- [How to Contribute](https://github.com/cunninghamp/ExchangeAnalyzer/wiki/How-to-Contribute)
-- [Exchange Analyzer Homepage](https://github.com/cunninghamp/ExchangeAnalyzer)
+- [Wiki Home Page](https://github.com/cunninghamp/ExchangeAnalyzer/wiki)
+- [Exchange Analyzer Homepage](https://exchangeanalyzer.com)
+- [[Using Exchange Analyzer]]
+- [[Frequently Asked Questions]]
+- [[Development Overview]]
+- [[Exchange Analyzer Tests]]
+- [[How to Contribute]]
+- [[Contributors]]
