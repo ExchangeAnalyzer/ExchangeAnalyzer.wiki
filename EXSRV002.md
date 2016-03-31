@@ -1,6 +1,8 @@
 #Build Numbers
 
-Check if Exchange Servers are running the latest build. If the script can't connect to TechNet to retrieve the latest build numbers, then it will throw a warning. You can manually check your server build numbers using the links below.
+Check if Exchange Servers are running the latest build. This test uses Exchange Server build number info stored in an XML file. When Microsoft releases a new version of Exchange (such as a cumulative update) the XML data may become out of date, in which case you should update your XML file by downloading the latest build of Exchange Analyzer (we'll do our best to push an update when Microsoft releases new builds).
+
+Alternatively, You can manually check your server build numbers using the links below.
 
 ##Best Practice
 
