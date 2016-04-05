@@ -85,3 +85,56 @@ This is clearer:
 $SSLv3Enabled = $true
 ```
 
+###Tests.xml Comments
+
+The comments in Tests.xml are used in the final report, and can refer to one server or multiple servers. Write comments for tests that make sense for either context.
+
+Example:
+
+**Incorrect**
+
+```
+The mailbox database is not mounted.
+```
+
+**Correct**
+
+```
+One or more mailbox databases are not mounted.
+```
+
+###Tests.xml Tags
+
+In the Tests.xml file use open and closing tags for all comments, even those that are not being used by that test.
+
+Example:
+
+**Incorrect**
+
+```
+<Test>
+	<Id>TEST001</Id>
+	<Category>Examples</Category>
+	<Name>Example Test Name</Name>
+	<Description>This is an example test.</Description>
+	<IfInfoComments/>
+	<IfPassedComments>The example test has passed.</IfPassedComments>
+	<IfWarningComments/>
+	<IfFailedComments>The example test has failed.</IfFailedComments>
+</Test>
+```
+
+**Correct**
+
+```
+<Test>
+	<Id>TEST001</Id>
+	<Category>Examples</Category>
+	<Name>Example Test Name</Name>
+	<Description>This is an example test.</Description>
+	<IfInfoComments></IfInfoComments>
+	<IfPassedComments>The example test has passed.</IfPassedComments>
+	<IfWarningComments></IfWarningComments>
+	<IfFailedComments>The example test has failed.</IfFailedComments>
+</Test>
+```
