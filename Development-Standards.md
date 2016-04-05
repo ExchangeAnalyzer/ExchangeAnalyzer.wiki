@@ -2,7 +2,7 @@ Exchange Analyzer is a community project with multiple contributors. It is also 
 
 These standards will evolve over time as development of Exchange Analyzer continues. If you have comments or suggestions you can email feedback@exchangeanalyzer.com.
 
-- [#development-cycle]]
+- [#development-cycle]
 
 ##Development Cycle
 
