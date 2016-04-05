@@ -1,6 +1,8 @@
 Exchange Analyzer is a community project with multiple contributors. It is also a young project, still taking shape as development continues. As such, some standards need to be applied to keep things running smoothly and maintain code quality as best we can.
 
-These standards will evolve over time as development of Exchange Analyzer continues.
+These standards will evolve over time as development of Exchange Analyzer continues. If you have comments or suggestions you can email feedback@exchangeanalyzer.com.
+
+
 
 ##Development Cycle
 
@@ -59,7 +61,7 @@ foreach ($server in $ExchangeServers)
 }
 ```
 
-##Descriptive Variable Names
+###Descriptive Variable Names
 
 Use descriptive variable names that will make sense when any line of code is read in isolation.
 
@@ -208,3 +210,32 @@ Before submitting a PR you should test your code in the following ways:
 4. Run in a PS Remoting session to Exchange 2013
 
 During testing, also test your error handling by doing things like shutting down one server, or stopping a relevant service (e.g. stop the Information Store service on a Mailbox server when running database tests).
+
+###PSScriptAnalyzer and PowerShell Best Practices
+
+The PSScriptAnalyzer tool will report on what are considered to be PowerShell best practices. Some of the best practices are good, and some of them do not need to be strictly adhered to. As such, we do not adhere to all of the recommendations of PSScriptAnalyzer.
+
+However, we do adhere to obvious PowerShell best practices such as use of aliases.
+
+For example:
+
+*Incorrect*
+
+```
+$ExchangeServers | ? {$_.AdminDisplayVersion -like "*14.*"}
+
+```
+
+*Acceptable*
+
+```
+$ExchangeServers | Where {$_.AdminDisplayVersion -like "*14.*"}
+
+```
+
+*Not Required*
+
+```
+$ExchangeServers | Where-Object -FilterScript {$_.AdminDisplayVersion -like "*14.*"}
+
+```
