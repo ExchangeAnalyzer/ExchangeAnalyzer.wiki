@@ -3,6 +3,18 @@ Exchange Analyzer is a community project with multiple contributors. It is also 
 These standards will evolve over time as development of Exchange Analyzer continues. If you have comments or suggestions you can email feedback@exchangeanalyzer.com.
 
 - [Development Cycle](#development-cycle)
+- [Code Standards](#code-standards)
+  - [Keep Run-ExchangeAnalyzer.ps1 as small as possible](#keep-run-exchangeanalyzerps1-as-small-as-possible)
+  - [WMI/Registry calls](#wmiregistry-calls)
+  - [Whitespace/Indentation](#whitespaceindentation)
+  - [Descriptive Variable Names](#descriptive-variable-names)
+  - [Tests.xml Comments](#testsxml-comments)
+  - [Tests.xml Tags](#testsxml-tags)
+  - [Verbose Output](#verbose-output)
+  - [Handle Errors and Exceptions](#handle-errors-and-exceptions)
+  - [Comment your Code](#comment-your-code)
+  - [Test your Code](#test-your-code)
+  - [PSScriptAnalyzer and PowerShell Best Practices](#psscriptanalyzer-and-powershell-best-practices)
 
 ##Development Cycle
 
