@@ -3,6 +3,7 @@
 - [[Using Exchange Analyzer]]
 - [[Development Overview]]
 - [[Exchange Analyzer Tests]]
+- [[Proposed Tests]]
 - [[Frequently Asked Questions]]
 - [[How to Contribute]]
 - [[Contributors]]
