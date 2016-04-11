@@ -9,32 +9,10 @@
 - [[Contributors]]
 
 ###Test References
-- Active Directory
- - [[AD001]]
- - [[AD002]]
-- Exchange Servers
- - [[EXSRV001]]
- - [[EXSRV002]]
-- Client Access
- - [[CAS001]]
- - [[CAS002]]
- - [[CAS003]]
- - [[CAS004]]
-- POP/IMAP
- - [[POP001]]
- - [[POP002]]
- - [[POP003]]
-- Databases
- - [[DB001]]
+- [Exchange Servers](https://github.com/ExchangeAnalyzer/ExchangeAnalyzer/wiki/Exchange-Analyzer-Tests#exchange-servers)
+- [Client Access](https://github.com/ExchangeAnalyzer/ExchangeAnalyzer/wiki/Exchange-Analyzer-Tests#client-access)
+- [POP](https://github.com/ExchangeAnalyzer/ExchangeAnalyzer/wiki/Exchange-Analyzer-Tests#pop)
+- [Databases](https://github.com/ExchangeAnalyzer/ExchangeAnalyzer/wiki/Exchange-Analyzer-Tests#databases)
 - Windows Server
- - [[WSSRV001]]
- - [[WSSRV002]]
- - [[WSSRV003]]
- - [[WSSRV004]]
- - [[WSSRV005]]
- - [[WSSRV006]]
-- Hardware
- - [[HW001]]
- - [[HW002]]
-- Network
- - [[NET001]]
+- [Active Directory](https://github.com/ExchangeAnalyzer/ExchangeAnalyzer/wiki/Exchange-Analyzer-Tests#hardware)
+- [Hardware](https://github.com/ExchangeAnalyzer/ExchangeAnalyzer/wiki/Exchange-Analyzer-Tests#hardware)
