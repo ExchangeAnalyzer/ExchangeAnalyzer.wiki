@@ -75,14 +75,6 @@ Client Access
 	- **CAS001**: Check if multiple namespaces exist for a protocol within the same AD site
 	- **CAS002**: Check that CAS URLs don't contain server FQDNs (all protocols checked)
 	- TTL on CAS namespace(s) DNS entries is too high (should be low to allow fast propagation of changes)
-- OWA
-	- UPN logon format is in use (recommended to use UPN logon format)
-	- Authentication method matches with ECP vdir (should match)
-- If IMAP service enabled:
-	- IMAP disallows plain text login (should be disallowed)
-	- IMAP protocol logging disabled (should be disabled)
-	- X509.CertificateName configured
-
 
 Databases
 
