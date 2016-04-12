@@ -2,11 +2,6 @@
 
 This document contains a draft list of proposed tests to be performed by the Exchange Analyzer. Any tests prefixed with a Test ID in bold have already been added to the Exchange Analyzer.
 
-Exchange Organization
-
-- Split-permission not used
-
-
 Windows Server (Per Server)
 
 - **WSSRV001:** Free space on C: volume - alert if less than 30% or less than 30Gb
