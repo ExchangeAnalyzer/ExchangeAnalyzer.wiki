@@ -2,22 +2,6 @@
 
 This document contains a draft list of proposed tests to be performed by the Exchange Analyzer. Any tests prefixed with a Test ID in bold have already been added to the Exchange Analyzer.
 
-Active Directory
-
-- Active Directory server down or unreachable
-- Active Directory server has less than 4 GB of memory
-- FSMO Role availability
-- Directory Server DNS name resolution failure
-- Empty server container in legacy admin group
-- The Microsoft System Attendant attribute is missing
-- Permissions inheritance block on configuration object
-- Permissions Inheritance Block on Domain Object
-- The Write DACL for the Exchange Enterprise Servers group should be removed from the root of the domain
-- A Single-labeled DNS Domain was Detected
-- Domain controllers are not running latest service pack
-- Some dcs arent gcs
-- **AD001 and AD002** 2008+ FFL? (2003 not supported)
-
 Exchange Organization
 
 - Split-permission not used
