@@ -46,15 +46,6 @@ Hardware
 - **HW001:** Detect VMware/hyperv and reference kb support page
 - **HW002:** Power Plan is set to High Performance
 
-Network
-
-- Multiple default gateways detected
-- Computer is using WINS
-- Nic teaming is enabled
-- Ipv6 is disabled
-- **NET001:** Power Management is disabled on NICs
-
-
 Exchange Server (Per-Server)
 
 - **EXSRV001:** Exchange 2010 or earlier present.
@@ -92,11 +83,6 @@ Client Access
 - OWA
 	- UPN logon format is in use (recommended to use UPN logon format)
 	- Authentication method matches with ECP vdir (should match)
-- POP service:
-	- **POP001**: POP service(s) running? (Info only)
-	- **POP002**: POP disallows plain text login (should be disallowed)
-	- **POP003**: POP protocol logging disabled (should be disabled due to lack of automatic cleanup)
-	- **POP004**: X509.CertificateName configured (should be configured and should be a name that is on the cert)
 - If IMAP service enabled:
 	- IMAP disallows plain text login (should be disallowed)
 	- IMAP protocol logging disabled (should be disabled)
