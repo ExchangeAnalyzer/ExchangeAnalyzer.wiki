@@ -30,6 +30,6 @@ To see verbose output run:
 
 ##Exchange Analyzer Output
 
-Internet Explorer will automatically open the HTML report when the script has finished. THe report contains information about the tests that were performed, and their results (such as "Passed" or "Failed"). Links to more information is provided for most tests.
+Internet Explorer will automatically open the HTML report when the script has finished. The report contains information about the tests that were performed, and their results (such as "Passed" or "Failed"). Links to more information is provided for most tests.
 
 ![Exchange Analyzer Sample Report](https://github.com/cunninghamp/ExchangeAnalyzer/blob/master/Examples/exchange-analyzer-example-report-01.png)
