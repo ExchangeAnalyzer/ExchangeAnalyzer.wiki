@@ -2,6 +2,10 @@
 
 This document contains a draft list of proposed tests to be performed by the Exchange Analyzer. Any tests prefixed with a Test ID in bold have already been added to the Exchange Analyzer. Some others have been raised as Issues so that they can be tracked there instead. This list needs a major tidy up to remove any that are already logged as issues, or already completed, so that all that remains is a "to do" list.
 
+Active Directory
+
+- AD Recycle Bin (warn if not enabled)
+
 Windows Server (Per Server)
 
 - **WSSRV001:** Free space on C: volume - alert if less than 30% or less than 30Gb
@@ -74,7 +78,7 @@ Client Access
 - CAS namespace healthcheck using http://exchangeserverpro.com/testing-exchange-server-2013-client-access-server-health-with-powershell/
 	- **CAS001**: Check if multiple namespaces exist for a protocol within the same AD site
 	- **CAS002**: Check that CAS URLs don't contain server FQDNs (all protocols checked)
-	- TTL on CAS namespace(s) DNS entries is too high (should be low to allow fast propagation of changes)
+	- **CAS003**: TTL on CAS namespace(s) DNS entries is too high (should be low to allow fast propagation of changes)
 
 Databases
 
