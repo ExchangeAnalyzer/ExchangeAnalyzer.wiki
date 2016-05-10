@@ -27,7 +27,7 @@ Windows Server (Per Server)
 - One of the dns servers is non-responsive
 - PS 4.0 not present
 - Server name too long
-- Windows firewall is disabled
+- **WSSRV007:** Windows firewall is disabled
 - Application log size
 - X errors in app/sys log?
 - Av exclusions (how to test? Just generate the list for manual verification I guess.)
