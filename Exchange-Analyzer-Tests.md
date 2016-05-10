@@ -14,6 +14,7 @@ This document contains the tests performed by the Exchange Analyzer.
 | Client Access Namespaces | Check if multiple namespaces exist for a protocol within the same AD site. | [[More Info|CAS001]] |
 | Server FQDNs in URLs | Check that CAS URLs don't contain server FQDNs. |
 | SSL 3.0 Protocol | Check that SSL 3.0 is disabled. | [[More Info|CAS003]] |
+| Client Access TTLs | Check that TTLs on DNS entries for CAS namespaces are not excessive | [[More Info|CAS005]]
 
 
 ### POP
