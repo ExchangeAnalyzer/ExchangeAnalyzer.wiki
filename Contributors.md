@@ -17,3 +17,4 @@ Thank you to the following contributors:
 
 - Chris Brown ([Blog](https://www.flamingkeys.com) | [Twitter](https://twitter.com/chrisbrownie))
 - Mike Crowley ([Blog](https://mikecrowley.wordpress.com/) | [Twitter](https://twitter.com/miketcrowley))
+- Marc Nivens (Microsoft)
