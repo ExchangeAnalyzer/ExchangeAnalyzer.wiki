@@ -133,6 +133,7 @@ Database Availability Groups (Per DAG)
 	- DAG network interfaces have wrong protocols enabled and TCP/IP configuration (which will cause DAG net autoconfig to fail)
 	- Dag latency test (<500ms)
 	- NLB used on cluster member
+        - DAG network compression/encryption not set to recommended setting
 
 
 Transport
