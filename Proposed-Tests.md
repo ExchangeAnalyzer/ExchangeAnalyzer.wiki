@@ -223,6 +223,7 @@ Public Folders
 - One or more mailbox users have a default public folder mailbox that is not excluded from serving hierarchy
 - One or more PF mailboxes exceed 80% of recommended maximum PF mailbox size (100Gb)
 - One or more PF mailboxes are exempt from quotas
+- Primary hierarchy mailbox is not protected from accidental deletion
 
 
 Security
