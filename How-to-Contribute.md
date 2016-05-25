@@ -18,6 +18,8 @@ The suggested development workflow is:
 3. Make your changes to the forked version and perform your testing
 4. Submit a pull request to the development branch
 
+If you are new to using Github [here are some tips to get you started](http://paulcunningham.me/git-workflow-powershell-scripting/).
+
 ##Creating Issues for Development of New Tests
 
 We are tracking all development tasks as Issues on GitHub. Issues allow us to maintain conversations for each tests, and track development items against milestones.
