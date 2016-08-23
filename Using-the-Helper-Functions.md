@@ -2,7 +2,7 @@
 
 The ExchangeAnalyzer module contains some helper functions to provide the capability to fetch registry and WMI information from servers, and store the information for-reuse between tests.
 
-The goal of the helper functions is to allow the information to be collected in a standardized manner with appropriate error handling, without requiring individual tests to contain their own logic to retrieve and process the information. Over time the helper functions will be improved to be more robust and reliable.
+The goal of the helper functions is to allow the information to be collected in a standardized manner with appropriate error handling, without requiring individual tests to contain their own logic to retrieve and process the information. Over time the helper functions will be improved to be more robust and reliable, which benefits all tests that use registry or WMI information.
 
 ##Helper Function Names
 * Get-ExARegistryValue
