@@ -16,7 +16,26 @@ Documentation to be completed.
 
 ##Get-ExAWmiObject
 
-Documentation to be completed.
+WMI information for a server can be retrieved using Get-ExAWmiObject. The parameters to use are:
+* Computer (mandatory)
+* Class (mandatory)
+* Property (optional)
+* Filter (optional)
+
+The Class, Property, and Filter parameters correspond to the parameters of the same name used for Get-WmiObject.
+
+###Example - Retrieve Win32_Service information about the Microsoft Exchange IMAP4 Service
+
+```
+[PS] C:\>Get-ExAWmiObject -Computer EX2013SRV1 -Class Win32_Service -Filter "Name='MSExchangeImap4'"
+
+ExitCode  : 1077
+Name      : MSExchangeImap4
+ProcessId : 0
+StartMode : Manual
+State     : Stopped
+Status    : OK
+```
 
 ##Set-ExAServerProperty
 
