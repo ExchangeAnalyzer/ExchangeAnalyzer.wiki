@@ -20,7 +20,7 @@ These standards will evolve over time as development of Exchange Analyzer contin
 
 To maintain a consistent development cadence of approximately monthly releases, the following cycle will be used:
 
-- Week 1: Project team conference call to discuss development, prioritize issues and new features, and agree on next milestone items. Most feedback and bug reports come in within 1 week of a release, so this call should take place about 1 week after the previous release.
+- Week 1: Project team discussion, prioritize issues and new features, and agree on next milestone items. Most feedback and bug reports come in within 1 week of a release, so this discussion should take place about 1 week after the previous release.
 - Week 2: Development of assigned tasks begins.
 - Week 3: Development of assigned tasks concludes. Target end of week 3 to submit PRs for review.
 - Week 4: Code reviews and PR merges. Release branch created and testing performed.
@@ -67,8 +67,7 @@ foreach ($Server in $ExchangeServers) { do something }
 **Correct**
 
 ```
-foreach ($server in $ExchangeServers)
-{
+foreach ($server in $ExchangeServers) {
      do something
 }
 ```
