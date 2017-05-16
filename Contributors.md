@@ -1,15 +1,11 @@
-#Exchange Analyzer Contributors
-
-##Core Team
+# Exchange Analyzer Contributors
 
 The Exchange Analyzer core team are:
 
-- Paul Cunningham ([Blog](http://exchangeserverpro.com) | [Github](https://github.com/cunninghamp) | [Twitter](https://twitter.com/exchservpro))
+- Paul Cunningham ([Blog](https://practical365.com) | [Github](https://github.com/cunninghamp) | [Twitter](https://twitter.com/paulcunningham))
 - Michael B Smith ([Blog](http://theessentialexchange.com/) | [Twitter](https://twitter.com/essentialexch))
 - Brian Desmond ([Blog](http://www.briandesmond.com/) | [Twitter](https://twitter.com/brdesmond))
 - Damian Scoles ([Blog](https://justaucguy.wordpress.com/))
-
-##Additional Contributions
 
 Additional contributors are welcome. Please refer to the [[Development Overview]] and [[How to Contribute]].
 
