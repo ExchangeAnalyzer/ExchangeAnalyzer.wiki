@@ -1,4 +1,4 @@
-###Exchange Analyzer Info
+### Exchange Analyzer Info
 - [Wiki Home Page](https://github.com/cunninghamp/ExchangeAnalyzer/wiki)
 - [[Using Exchange Analyzer]]
 - [[Development Overview]]
@@ -8,7 +8,7 @@
 - [[How to Contribute]]
 - [[Contributors]]
 
-###Test References
+### Test References
 - [Exchange Servers](https://github.com/ExchangeAnalyzer/ExchangeAnalyzer/wiki/Exchange-Analyzer-Tests#exchange-servers)
 - [Client Access](https://github.com/ExchangeAnalyzer/ExchangeAnalyzer/wiki/Exchange-Analyzer-Tests#client-access)
 - [POP](https://github.com/ExchangeAnalyzer/ExchangeAnalyzer/wiki/Exchange-Analyzer-Tests#pop)
