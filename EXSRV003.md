@@ -1,6 +1,6 @@
 # .NET Framework Version
 
-Check if Exchange Servers are running a supported and recommended version of the .NET Framework. .
+Check if Exchange Servers are running a supported and recommended version of the .NET Framework. This test only compares to the supported scenarios listed on the [Exchange Server Supportability Matrix](https://technet.microsoft.com/en-us/library/ff728623(v=exchg.150).aspx). If you are running a version of Exchange that is not currently in support the test will report it as unknown or unsupported. You will also see the out of date Exchange version reported in the Build Numbers test of the Exchange Analyzer report.
 
 ## Best Practice
 
@@ -10,8 +10,14 @@ For performance, stability and supportability reasons, Exchange Server is suppor
 
 ## What To Do
 
-If you have installed .NET Framework versions or updates that are not supported, then you should uninstall them from the server.
+If your version of Exchange is out of support you should upgrade your Exchange server.
+
+If your version of .NET Framework is unsupported you should update .NET Framework.
+
+If you have installed .NET Framework versions or updates that are not yet supported, then you should uninstall them from the server.
+
+If you need to upgrade both Exchange and .NET Framework then you should use the [Exchange Server Supportability Matrix](https://technet.microsoft.com/en-us/library/ff728623(v=exchg.150).aspx) to determine an upgrade path that will maintain you within supported scenarios.
 
 ## Exceptions
 
-n/a
+The Exchange build number for Edge Transport servers may be incorrectly reported if you have not updated your Edge Subscription after installing cumulative updates on the Edge Transport server. This might result in a false positive.
