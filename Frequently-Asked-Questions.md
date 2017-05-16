@@ -30,7 +30,7 @@ While running the script you receive an error message:
 
 Refer to the installation instructions and ensure that you have copied the PowerShell module to the correct path. You may also need to right-click the module file, select properties, and unblock it because it was downloaded from the internet.
 
-![](https://exchangeserverpro.com/images/exchangeanalyzer/module-error.png)
+![](https://practical365.com/images/exchangeanalyzer/module-error.png)
 
 ## Why do I get a warning about Get-ClientAccessServer being deprecated?
 
