@@ -1,4 +1,4 @@
-#How to Contribute
+# How to Contribute
 
 Exchange Analyzer is an open source, community-driven software project. Our development guidelines are a work in progress as the project grows, so please be patient with us. If you have any questions or suggestions, let us know at feedback@exchangeanalyzer.com.
 
@@ -20,7 +20,7 @@ The suggested development workflow is:
 
 If you are new to using Github [here are some tips to get you started](http://paulcunningham.me/git-workflow-powershell-scripting/).
 
-##Creating Issues for Development of New Tests
+## Creating Issues for Development of New Tests
 
 We are tracking all development tasks as Issues on GitHub. Issues allow us to maintain conversations for each tests, and track development items against milestones.
 
@@ -28,17 +28,17 @@ If you would like to write a test please look at the [[proposed tests]] first. I
 
 The core team will help you with assigning a Test ID to the test. However, in the interim you can begin developing your test following the example test format provided in the \Examples folder of the repository.
 
-##Creating a Fork of the Repository
+## Creating a Fork of the Repository
 
 Fork the repository so that you can work on your own copy of the code. For more information on forking see [Github help](https://help.github.com/articles/fork-a-repo/).
 
-##Writing Your Test
+## Writing Your Test
 
 Your test should run independently of other tests. If your test will use data that other tests will also rely on (e.g. the output of Get-ExchangeCertificate, or Get-SendConnector) look for variables in Run-ExchangeAnalyzer.ps1 that already contain that data. If they do not exist, then you can add them to Run-ExchangeAnalyzer.ps1 as part of your test development and include them in your pull request.
 
 For more detail on how the Exchange Analyzer works read the [Development Overview](https://github.com/cunninghamp/ExchangeAnalyzer/wiki/Development-Overview). 
 
-##Submitting a Pull Request
+## Submitting a Pull Request
 
 When your code for tests or bug fixes is ready, create a pull request in GitHub. Make sure your pull request is for the development branch of the repository, not master.
 
