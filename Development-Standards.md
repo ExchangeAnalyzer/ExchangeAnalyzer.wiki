@@ -16,7 +16,7 @@ These standards will evolve over time as development of Exchange Analyzer contin
   - [Test your Code](#test-your-code)
   - [PSScriptAnalyzer and PowerShell Best Practices](#psscriptanalyzer-and-powershell-best-practices)
 
-##Development Cycle
+## Development Cycle
 
 To maintain a consistent development cadence of approximately monthly releases, the following cycle will be used:
 
@@ -26,11 +26,11 @@ To maintain a consistent development cadence of approximately monthly releases, 
 - Week 4: Code reviews and PR merges. Release branch created and testing performed.
 - Week 5: Publish the new release. Collect feedback.
 
-##Code Standards
+## Code Standards
 
 These code standards will continue to evolve over time. If you spot existing code that does not adhere new standards, and you think it warrants a rewrite of an existing test, then submit an issue for consideration at the next project team meeting.
 
-###Keep Run-ExchangeAnalyzer.ps1 as Small as Possible
+### Keep Run-ExchangeAnalyzer.ps1 as Small as Possible
 
 The main script file, Run-ExchangeAnalyzer.ps1, should be kept as small as possible.
 
@@ -46,13 +46,13 @@ Write-Verbose "$($ExchangeDatabases.Count) databases found."
 
 However, if collection of data requires many lines of code to be run, with error handling and other logic included, consider adding it to the ExchangeAnalyzer module as a function instead, and then run the function in the main script.
 
-###WMI/Registry Calls
+### WMI/Registry Calls
 
 Helper functions exist for making WMI or registry calls. The helper functions are designed to reduce the code footprint of tests, and ensure that mistakes to not proliferate across multiple tests through copy/paste code. These functions should be used instead of writing your own code (e.g. don't use Get-WMIObject).
 
 *A link to Wiki documentation will be added here*
 
-###Whitespace/Indentation
+### Whitespace/Indentation
 
 Use whitespace/indentation for code such as try/catch blocks and foreach loops. Readability is important so that your peers can easily review your code and spot bugs.
 
@@ -72,7 +72,7 @@ foreach ($server in $ExchangeServers) {
 }
 ```
 
-###Descriptive Variable Names
+### Descriptive Variable Names
 
 Use descriptive variable names that will make sense when any line of code is read in isolation.
 
@@ -114,7 +114,7 @@ This is clearer:
 $SSLv3Enabled = $true
 ```
 
-###Tests.xml Comments
+### Tests.xml Comments
 
 The comments in Tests.xml are used in the final report, and can refer to one server or multiple servers. Write comments for tests that make sense for either context.
 
@@ -132,7 +132,7 @@ The mailbox database is not mounted.
 One or more mailbox databases are not mounted.
 ```
 
-###Tests.xml Tags
+### Tests.xml Tags
 
 In the Tests.xml file use open and closing tags for all comments, even those that are not being used by that test.
 
@@ -168,13 +168,13 @@ Example:
 </Test>
 ```
 
-###Verbose Output
+### Verbose Output
 
 Use Write-Verbose to provide output while the script is running. This can also help with bug reports to identity where in a test a failure occurred.
 
 *A logging function is planned for development that will allow us to use a single command to write verbose output as well as write information to a log file for troubleshooting purposes.*
 
-###Handle Errors and Exceptions
+### Handle Errors and Exceptions
 
 Use try/catch blocks to handle errors when running PowerShell cmdlets.
 
@@ -207,11 +207,11 @@ Switch ($ServiceStatus)
 }
 ```
 
-###Comment your Code
+### Comment your Code
 
 Please write comments in your code to assist code reviewers with understanding what you have written, and how it is intended to work.
 
-###Test your Code
+### Test your Code
 
 Before submitting a PR you should test your code in the following ways:
 
@@ -222,7 +222,7 @@ Before submitting a PR you should test your code in the following ways:
 
 During testing, also test your error handling by doing things like shutting down one server, or stopping a relevant service (e.g. stop the Information Store service on a Mailbox server when running database tests).
 
-###PSScriptAnalyzer and PowerShell Best Practices
+### PSScriptAnalyzer and PowerShell Best Practices
 
 The PSScriptAnalyzer tool will report on what are considered to be PowerShell best practices. Some of the best practices are good, and some of them do not need to be strictly adhered to. As such, we do not adhere to all of the recommendations of PSScriptAnalyzer.
 
