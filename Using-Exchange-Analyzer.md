@@ -1,4 +1,4 @@
-##Installing Exchange Analyzer
+## Installing Exchange Analyzer
 
 Exchange Analyzer consists of a series of PowerShell scripts, PowerShell modules, and XML data files. Installation is performed manually using the following steps.
 
@@ -14,7 +14,7 @@ Exchange Analyzer consists of a series of PowerShell scripts, PowerShell modules
 4. Copy the folders in the Modules folder to C:\Windows\System32\WindowsPowerShell\v1.0\Modules\
 5. Open a new Exchange Management Shell console.
 
-##Running Exchange Analyzer
+## Running Exchange Analyzer
 
 To run the Exchange Analyzer open an Exchange management shell, navigate to the folder with the script files (e.g. C:\Scripts\ExchangeAnalyzer) and run:
 
@@ -28,7 +28,7 @@ To see verbose output run:
 .\Run-ExchangeAnalyzer.ps1 -Verbose
 ```
 
-##Exchange Analyzer Output
+## Exchange Analyzer Output
 
 Internet Explorer will automatically open the HTML report when the script has finished. The report contains information about the tests that were performed, and their results (such as "Passed" or "Failed"). Links to more information is provided for most tests.
 
