@@ -1,4 +1,4 @@
-##Proposed Tests
+## Proposed Tests
 
 This document contains a draft list of proposed tests to be performed by the Exchange Analyzer. Any tests prefixed with a Test ID in bold have already been added to the Exchange Analyzer. Some others have been raised as Issues so that they can be tracked there instead. This list needs a major tidy up to remove any that are already logged as issues, or already completed, so that all that remains is a "to do" list.
 
