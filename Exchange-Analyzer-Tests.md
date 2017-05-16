@@ -25,13 +25,13 @@ This document contains the tests performed by the Exchange Analyzer.
 | POP Secure Login | Checks that insecure POP logins are not permitted. | [[More Info|POP002]] |
 | POP Protocol Logging | Checks that protocol logging is not enabled for POP. | [[More Info|POP003]] |
 
-###Databases
+### Databases
 
 | Name | Description | Reference |
 |:---:|:---:|:---:|
 | Database Backups | Check that a database backup has run in the last 24 hours | [[More Info|DB001]] |
 
-###Active Directory
+### Active Directory
 
 | Name | Description | Reference |
 |:---:|:---:|:---:|
@@ -39,7 +39,7 @@ This document contains the tests performed by the Exchange Analyzer.
 | AD Forest Level | Check that the Active Directory Forest is Windows 2008 or greater | [[More Info|AD002]] |
 
 
-###Hardware
+### Hardware
 
 | Name | Description | Reference |
 |:---:|:---:|:---:|
