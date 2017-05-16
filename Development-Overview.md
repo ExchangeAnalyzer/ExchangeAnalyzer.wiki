@@ -1,8 +1,8 @@
-#Exchange Analyzer Development Overview
+# Exchange Analyzer Development Overview
 
 The goal of the Exchange Analyzer project is to develop a free, open source tool that analyzes various configurations of an Exchange Server 2013/2016 organization and compares their values to documented best practices, displaying these results and supporting guidance to the user.
 
-###Table of Contents
+### Table of Contents
 - [Environment Requirements and Boundaries](#environment-requirements-and-boundaries)
 - [User Interface](#user-interface)
 - [Output](#output)
@@ -11,7 +11,7 @@ The goal of the Exchange Analyzer project is to develop a free, open source tool
 - [Releases and Branches](#releases)
 - [Future Development Considerations](#future-development-considerations)
 
-##Environment Requirements and Boundaries
+## Environment Requirements and Boundaries
 
 The Exchange Analyzer is expected to work with the following requirements:
 
@@ -22,17 +22,17 @@ The Exchange Analyzer is expected to work with the following requirements:
 - PowerShell 4.0
 - Running from a domain-joined computer
 
-##User Interface
+## User Interface
 
 The Exchange Analyzer runs in the Exchange Management Shell. Verbose output and warning messages are displayed when applicable.
 
-##Output
+## Output
 
 The results of the Exchange Analyzer tests are output to a HTML file that is auto-opened in Internet Explorer.
 
-##Exchange Analyzer Components
+## Exchange Analyzer Components
 
-###Main Script
+### Main Script
 The main script is Run-ExchangeAnalyzer.ps1. This script will collect information about the Exchange environment and then iterate through the tests.
 
 Tests should make use of information collected in standard variables in the main script, e.g. **$ExchangeServers** contains the results of *Get-ExchangeServer*, so you do not need to run *Get-ExchangeServer* multiple times in different tests.
@@ -41,20 +41,20 @@ If you need to suggest a new standard variable that will serve multiple tests, p
 
 The overriding goal is to keep the main script, Run-ExchangeAnalyzer.ps1, as lean as possible.
 
-###PowerShell Module
+### PowerShell Module
 The ExchangeAnalyer PowerShell module contains helper functions that are used by other tests, or that collect information into a variable to be used by other tests. For example, the *Get-TestResultObject* function is called by every test to roll a custom object representing the results of that test.
 
-###Data
+### Data
 The Data folder contains XML files that are used by the main script.
 
 The *Tests.xml* file contains information about each test. If a test is not added to the Tests.xml file, then that test will not be performed when the main script is run.
 
-###Tests
+### Tests
 Each test is a standalone PowerShell script named according to the test ID. If a test is added to the *Tests.xml* file then the script will look for a matching script file in the Tests folder. If no matching script file is found then that test will not be performed.
 
 **Tip:** Removing all other tests from the \Tests folder will make your development faster because the missing tests will be skipped.
 
-##How to Add a New Test
+## How to Add a New Test
 
 The suggested development workflow is on the [[How to Contribute]] page of this Wiki.
 
@@ -100,7 +100,7 @@ An example test file is included in the \Examples folder of the repository with 
 
     Run-TESTID
 
-##Releases and Branches
+## Releases and Branches
 
 The Master branch of the Github repository will always contain the latest, tested code that is expected to work well in most environments. That said, Master may still contain bugs due the variety of Exchange environments in the field. Master is used to generate releases, and releases will be uploaded to the TechNet Script Gallery as well.
 
@@ -111,7 +111,7 @@ Branches, or forks, off Development are used to create individual tests, bug fix
 For more information see [A Successful Git Branching Model](http://nvie.com/posts/a-successful-git-branching-model/).
 
 
-##Future Development Considerations
+## Future Development Considerations
 
 - Support for Edge Transport servers
 - Support for Office 365 Hybrid Configurations
