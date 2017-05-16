@@ -1,20 +1,20 @@
-###THIS IS A DRAFT
+THIS IS A DRAFT DOCUMENT
 
 The ExchangeAnalyzer module contains some helper functions to provide the capability to fetch registry and WMI information from servers, and store the information for-reuse between tests.
 
 The goal of the helper functions is to allow the information to be collected in a standardized manner with appropriate error handling, without requiring individual tests to contain their own logic to retrieve and process the information. Over time the helper functions will be improved to be more robust and reliable, which benefits all tests that use registry or WMI information.
 
-##Helper Function Names
+## Helper Function Names
 * Get-ExARegistryValue
 * Get-ExAWmiObject
 * Set-ExAServerProperty
 * Get-ExAServerProperty
 
-##Get-ExARegistryValue
+## Get-ExARegistryValue
 
 Documentation to be completed.
 
-##Get-ExAWmiObject
+## Get-ExAWmiObject
 
 WMI information for a server can be retrieved using Get-ExAWmiObject. The parameters to use are:
 * Computer (mandatory)
@@ -24,7 +24,7 @@ WMI information for a server can be retrieved using Get-ExAWmiObject. The parame
 
 The Class, Property, and Filter parameters correspond to the parameters of the same name used for Get-WmiObject.
 
-####Example - Retrieve Win32_Service information about the Microsoft Exchange IMAP4 Service
+#### Example - Retrieve Win32_Service information about the Microsoft Exchange IMAP4 Service
 
 ```
 [PS] C:\>Get-ExAWmiObject -Computer EX2013SRV1 -Class Win32_Service -Filter "Name='MSExchangeImap4'"
@@ -54,11 +54,11 @@ foreach ($IMAPService in $IMAPServices)
 }
 ```
 
-##Set-ExAServerProperty
+## Set-ExAServerProperty
 
 An example of setting a property in a server property bag is included in the demonstration of Get-ExAWmiObject above. More complex usage of Set-ExAServerProperty can also be applied by calling other helper functions.
 
-####Example - Retrieving registry values and storing them as properties in a server property bag
+#### Example - Retrieving registry values and storing them as properties in a server property bag
 
 ```
 foreach ($s in $ExchangeServers)
@@ -67,6 +67,6 @@ foreach ($s in $ExchangeServers)
 }
 ```
 
-##Get-ExAServerProperty
+## Get-ExAServerProperty
 
 Documentation to be completed.
