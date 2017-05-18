@@ -1,5 +1,3 @@
-THIS IS A DRAFT DOCUMENT
-
 The ExchangeAnalyzer module contains some helper functions to provide the capability to fetch registry and WMI information from servers, and store the information for-reuse between tests.
 
 The goal of the helper functions is to allow the information to be collected in a standardized manner with appropriate error handling, without requiring individual tests to contain their own logic to retrieve and process the information. Over time the helper functions will be improved to be more robust and reliable, which benefits all tests that use registry or WMI information.
@@ -12,7 +10,17 @@ The goal of the helper functions is to allow the information to be collected in 
 
 ## Get-ExARegistryValue
 
-Documentation to be completed.
+To retrieve a registry value use the Get-EXaRegistryValue function. The parameters to use are:
+
+- Host (mandatory)
+- Hive (mandatory)
+- Key (mandatory)
+- Value (mandatory)
+
+**Example - Retrieve the .NET Framework release value for .NETFX version 4.x.x from the registry**
+```
+$NetFxRelease = Get-ExARegistryValue -Host $ServerName -Hive LocalMachine -Key 'SOFTWARE\Microsoft\NET Framework Setup\NDP\v4\Full' -Value 'Release'
+```
 
 ## Get-ExAWmiObject
 
@@ -56,7 +64,15 @@ foreach ($IMAPService in $IMAPServices)
 
 ## Set-ExAServerProperty
 
-An example of setting a property in a server property bag is included in the demonstration of Get-ExAWmiObject above. More complex usage of Set-ExAServerProperty can also be applied by calling other helper functions.
+An example of setting a property in a server property bag is included in the demonstration of Get-ExAWmiObject above. The parameters to use are:
+* Server (mandatory)
+* Property (mandatory)
+
+```
+Set-ExAServerProperty -Server $Server -Property "$($Service)State" -Value $Service.State
+```
+
+More complex usage of Set-ExAServerProperty can also be applied by calling other helper functions.
 
 #### Example - Retrieving registry values and storing them as properties in a server property bag
 
@@ -69,4 +85,11 @@ foreach ($s in $ExchangeServers)
 
 ## Get-ExAServerProperty
 
-Documentation to be completed.
+To recall a server property use the Get-ExAServerProperty function. The parameters to use are:
+* Server (mandatory)
+* Property (mandatory)
+
+**Example - Retrieve the BuildDescription property for the server**
+```
+Get-ExAServerProperty -Server $Server -Property "BuildDescription"
+```
