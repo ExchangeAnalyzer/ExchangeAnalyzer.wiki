@@ -50,7 +50,7 @@ However, if collection of data requires many lines of code to be run, with error
 
 Helper functions exist for making WMI or registry calls. The helper functions are designed to reduce the code footprint of tests, and ensure that mistakes to not proliferate across multiple tests through copy/paste code. These functions should be used instead of writing your own code (e.g. don't use Get-WMIObject).
 
-*A link to Wiki documentation will be added here*
+- [Helper functions documentation](https://github.com/ExchangeAnalyzer/ExchangeAnalyzer/wiki/Using-the-Helper-Functions)
 
 ### Whitespace/Indentation
 
@@ -172,7 +172,7 @@ Example:
 
 Use Write-Verbose to provide output while the script is running. This can also help with bug reports to identity where in a test a failure occurred.
 
-*A logging function is planned for development that will allow us to use a single command to write verbose output as well as write information to a log file for troubleshooting purposes.*
+*A [logging function is planned for development](https://github.com/ExchangeAnalyzer/ExchangeAnalyzer/issues/50) that will allow us to use a single command to write verbose output as well as write information to a log file for troubleshooting purposes.*
 
 ### Handle Errors and Exceptions
 
