@@ -36,7 +36,7 @@ Fork the repository so that you can work on your own copy of the code. For more 
 
 Your test should run independently of other tests. If your test will use data that other tests will also rely on (e.g. the output of Get-ExchangeCertificate, or Get-SendConnector) look for variables in Run-ExchangeAnalyzer.ps1 that already contain that data. If they do not exist, then you can add them to Run-ExchangeAnalyzer.ps1 as part of your test development and include them in your pull request.
 
-For more detail on how the Exchange Analyzer works read the [Development Overview](https://github.com/cunninghamp/ExchangeAnalyzer/wiki/Development-Overview) and the ]Development Standards](https://github.com/ExchangeAnalyzer/ExchangeAnalyzer/wiki/Development-Standards).
+For more detail on how the Exchange Analyzer works read the [Development Overview](https://github.com/cunninghamp/ExchangeAnalyzer/wiki/Development-Overview) and the [Development Standards](https://github.com/ExchangeAnalyzer/ExchangeAnalyzer/wiki/Development-Standards).
 
 ## Submitting a Pull Request
 
