@@ -1,6 +1,9 @@
 # .NET Framework Version
 
-Check if Exchange Servers are running a supported and recommended version of the .NET Framework. This test only compares to the supported scenarios listed on the [Exchange Server Supportability Matrix](https://technet.microsoft.com/en-us/library/ff728623(v=exchg.150).aspx). If you are running a version of Exchange that is not currently in support the test will report it as unknown or unsupported. You will also see the out of date Exchange version reported in the Build Numbers test of the Exchange Analyzer report.
+Check if Exchange Servers are running a supported and recommended version of the .NET Framework. This test only compares to the supported scenarios listed on the [Exchange Server Supportability Matrix](https://technet.microsoft.com/en-us/library/ff728623(v=exchg.150).aspx).
+
+- If you are running a version of Exchange that is not currently in support the test will report it as unknown or unsupported. You will also see the out of date Exchange version reported in the Build Numbers test of the Exchange Analyzer report.
+- If your .NET Framework version is reported as "Unknown" you should manually verify it against the Exchange Supportability Matrix as it's possible you are running an unsupported version. If you find that the report is a false positive please send the details including your HTML report and PowerShell output to feedback@exchangeanalyzer.com.
 
 ## Best Practice
 
