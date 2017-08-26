@@ -67,18 +67,18 @@ Exchange Server (Per-Server)
 Client Access
 
 - Certificates
-	- SSL cert is from public CA (or at least the cert bound to front end site in IIS is)
-	- Key length at least 2048 bits
-	- Expiring SSL certs (how long until it will expire)
+	- **CAS006**: SSL cert is from public CA (or at least the cert bound to front end site in IIS is)
+	- **CAS008**: Key length at least 2048 bits
+	- **CAS007**: Expiring SSL certs (how long until it will expire)
 	- **CAS003**: SSL3 protocol support (should be disabled)
 	- **CAS004**: RC4 cipher support (should be disabled)
-	- Certificate Principal Mismatch (We should validate against vdir configs not hostname)
+	- **CAS009**: Certificate Principal Mismatch (We should validate against vdir configs not hostname)
 	- Ssl offload in use
 	- Qualys SSL Lab test grade via API (I have a script for this)
-- CAS namespace healthcheck using http://exchangeserverpro.com/testing-exchange-server-2013-client-access-server-health-with-powershell/
+	- CAS namespace healthcheck using http://exchangeserverpro.com/testing-exchange-server-2013-client-access-server-health-with-powershell/
 	- **CAS001**: Check if multiple namespaces exist for a protocol within the same AD site
 	- **CAS002**: Check that CAS URLs don't contain server FQDNs (all protocols checked)
-	- **CAS003**: TTL on CAS namespace(s) DNS entries is too high (should be low to allow fast propagation of changes)
+	- **CAS005**: TTL on CAS namespace(s) DNS entries is too high (should be low to allow fast propagation of changes)
 
 Databases
 
