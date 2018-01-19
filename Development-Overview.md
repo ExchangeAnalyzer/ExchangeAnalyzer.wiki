@@ -1,5 +1,7 @@
 # Exchange Analyzer Development Overview
 
+**Note that active development of Exchange Analyzer has ended. However, this documentation is being retained for reference purposes.**
+
 The goal of the Exchange Analyzer project is to develop a free, open source tool that analyzes various configurations of an Exchange Server 2013/2016 organization and compares their values to documented best practices, displaying these results and supporting guidance to the user.
 
 ### Table of Contents
