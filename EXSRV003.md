@@ -1,5 +1,11 @@
 # .NET Framework Version
 
+***
+_Exchange Analyzer is no longer in active development. You can maintain Exchange Analyzer's reporting accuracy by:_
+
+- _Updating the build numbers XML file after each quarterly release using this script_
+- _Manually updating the /Data/NETFXSupportMatrix.csv file to match the Exchange Supportability Matrix_
+***
 Check if Exchange Servers are running a supported and recommended version of the .NET Framework. This test only compares to the supported scenarios listed on the [Exchange Server Supportability Matrix](https://technet.microsoft.com/en-us/library/ff728623(v=exchg.150).aspx).
 
 - If you are running a version of Exchange that is not currently in support the test will report it as unknown or unsupported. You will also see the out of date Exchange version reported in the Build Numbers test of the Exchange Analyzer report.
